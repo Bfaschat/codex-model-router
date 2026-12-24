@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-labelledby="t d">
+  <title id="t">Codex Model Router</title>
+  <desc id="d">An original branching routing mark with a central dispatcher, a solid violet tile and green, blue and warm white branches.</desc>
+  <rect x="8" y="8" width="496" height="496" rx="116" fill="#211938"/>
+  <g fill="none" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 256h56c33 0 38-24 61-49l65-71h60" stroke="#E7E1FF"/>
+    <path d="M176 256h66c24 0 42 0 69 0h65" stroke="#80E6CF"/>
+    <path d="M176 256c33 0 38 24 61 49l65 71h60" stroke="#92A7FF"/>
+  </g>
+  <rect x="85" y="238" width="39" height="36" rx="10" fill="#E7E1FF"/>
+  <circle cx="242" cy="256" r="27" fill="#211938" stroke="#80E6CF" stroke-width="13"/>
+  <circle cx="371" cy="136" r="19" fill="#E7E1FF"/>
+  <path d="m377 232 24 24-24 24-24-24z" fill="#80E6CF"/>
+  <circle cx="371" cy="376" r="19" fill="#92A7FF"/>
+  <path d="M144 128h46M144 384h46" stroke="#514565" stroke-width="10" stroke-linecap="round"/>
+</svg>
