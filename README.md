@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/hero.png" alt="Codex Model Router — Route the work. Keep the context lean." width="100%">
+<img src="assets/codex-model-router-logo.svg" alt="Codex Model Router logo" width="140">
+
+<h1>Codex Model Router</h1>
 
 <p><strong>A deliberate routing workflow for Codex.</strong><br>
 Send each task to the right specialist, with the reasoning effort it deserves.</p>
