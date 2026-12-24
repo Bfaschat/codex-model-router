@@ -24,7 +24,7 @@ Send each task to the right specialist, with the reasoning effort it deserves.</
 
 </div>
 
-> **Initial release.** Skill metadata, the eight agent presets, and installer behavior have been validated locally. Live end-to-end delegation in Codex has not yet been tested. The animations illustrate the workflow; they are not recorded execution logs.
+> **Validation:** Skill metadata, all eight presets and the installer have passed package checks. A native ChatGPT smoke test also passed **25/25** independent checkout validation cases. [See the test evidence](#verified-chat-smoke-test). The chat test is not a Codex runtime test; live Codex delegation remains untested.
 
 ## A better way to use a team
 
@@ -153,6 +153,27 @@ python3 -m unittest discover -s tests -v
 If a model or reasoning level is not available, the router should report it rather than silently switching. Check the actual subagent configuration and results in Codex's agent UI. The skill cannot guarantee token savings or change the running main model.
 
 Read the official [Codex subagent configuration](https://learn.chatgpt.com/docs/agent-configuration/subagents) and [skill authoring guide](https://learn.chatgpt.com/docs/build-skills) for the underlying capabilities.
+
+## Verified chat smoke test
+
+**24 December 2026 · 25/25 checks passed.** The published routing policy and specialist briefs were applied to native ChatGPT subagents, without opening Codex. The task was a small Python checkout total function, with strict integer-cent inputs and quantity limits.
+
+| Routed task | Requested model | Effort | Observed result |
+| :--- | :--- | :--- | :--- |
+| Developer: implement checkout validation | `gpt-6.2-sol` | Medium | Returned the function |
+| Security analyst: independently design validation checks | `gpt-6.2-astra` | High | Returned 25 checks |
+| Coordinator: execute the returned function and checks | Main session | Not exposed | 7 valid totals and 18 invalid pairs passed |
+
+The two independent native agent requests returned successfully, with no fallback. The main session ran the returned code against the independent verification cases. The checks covered inclusive bounds, exact integer types, boolean and subclass rejection, and required `ValueError` behavior.
+
+Reproduce the code-level result locally:
+
+```bash
+python3 examples/chat_smoke_test.py
+# PASS: 7 valid totals, 18 rejected pairs
+```
+
+The fixture reproduces the implementation and checks, not the original model dispatches. This verifies a two-role routing smoke test in ChatGPT, not installation or live dispatch of the Codex custom-agent TOML files. The requested model IDs and efforts were accepted; backend identity and token savings were not independently measured. The other six routes have not been live-tested in this run.
 
 ## Contributing
 

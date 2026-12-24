@@ -39,6 +39,8 @@ Respect explicit model and effort selections. A named custom agent's configured 
 
 If native agents are unavailable, continue directly when appropriate and report that no delegation occurred. Never launch another Codex CLI process, use a different provider, or request credentials to force routing.
 
+For an explicitly requested test outside Codex, use only that host's supported native agent and model/effort controls if available, applying the equivalent specialist briefs. Run a synthetic bounded task with independently designed checks. Record requested settings, returned results and actual verification, and distinguish the host-specific routing test from a Codex runtime test. Do not launch Codex just to test the workflow or claim all eight routes were tested from a partial test.
+
 ## Report
 
 For each delegated task, return a brief routing log with the task, assigned specialist, exact requested model ID, requested reasoning effort, observed outcome and relevant checks. Record rejected or changed routes. Do not claim an independently verified backend model identity unless the runtime exposes it; a successful dispatch proves only the accepted request and returned result. If working directly, say so. Do not invent token counts, pricing, savings or benchmark results.
